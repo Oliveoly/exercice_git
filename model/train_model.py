@@ -16,3 +16,5 @@ def train_model(X, y):
 
 if __name__ == "__main__":
     print("Modèle prêt à être entraîné !")
+
+    # comment
